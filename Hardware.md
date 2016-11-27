@@ -14,7 +14,7 @@ You can download it here: https://circuits.io/circuits/3349448-someone-circuit-e
 
 ### Wire connections:
 
-* Black - Ground
+* Black - Ground<br>
 
 * Brown - A0
 
@@ -42,7 +42,7 @@ The only requirement that really exists is that the voltage at the pin A0 must b
 
 #### Infrared detector
 
-Other ideas for detection of someone in the room without manually switching the switch may be the use of a infrared detector with a transistor working as a switch.
+Other ideas for detection of someone in the room without manually switching the switch may be the use of an infrared detector with a transistor working as a switch.
 
 [More to come in the future...][or not...]
 
