@@ -14,7 +14,7 @@ You can download it here: https://circuits.io/circuits/3349448-someone-circuit-e
 
 ### Wire connections:
 
-* Black - Ground<br>
+* Black - Ground
 
 * Brown - A0
 
@@ -25,14 +25,16 @@ You can download it here: https://circuits.io/circuits/3349448-someone-circuit-e
 
 These connections can be changed; for that, you need to change the Arduino sketch constants.
 
-### Materials needed to build the circuit.
+### Materials
 
--> Wemos D1 or D2 mini board (you can use an Arduino board with an esp8266 board as well, but I did no test that)
--> 2 LED's
--> 2 220 ohm's resistors
--> 1 1k ohm resistor
--> wires for the connections
--> switch
+The list bellow is for the circuit shown above.
+
+* Wemos D1 or D2 mini board (you can use an Arduino board with an esp8266 board as well, but I did no test that)
+* 2 LED's
+* 2 220 ohm's resistors
+* 1 1k ohm resistor
+* wires for the connections
+* switch
 
 ## Circuit requirements
 
