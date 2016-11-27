@@ -15,9 +15,13 @@ You can download it here: https://circuits.io/circuits/3349448-someone-circuit-e
 ### Wire connections:
 
 * Black - Ground
+
 * Brown - A0
+
 * Green - 5V
+
 * Orange - D1
+
 
 These connections can be changed; for that, you need to change the Arduino sketch constants.
 
